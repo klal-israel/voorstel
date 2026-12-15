@@ -471,7 +471,7 @@
     .zijfoto.portret img{aspect-ratio:auto;max-height:420px;object-position:50% 20%}
     .kaart{grid-column:1;grid-row:3;position:static;margin:28px 0 0}
     .plattegrond{grid-row:4;margin-top:28px}
-    .plattegrond img{height:260px;object-fit:cover;object-position:50% 50%}
+    .plattegrond img{height:360px;object-fit:cover;object-position:50% 50%}
     .zijfoto.breed{max-width:none;margin:0 0 24px}
     .tekst .wrap:has(.breed){row-gap:0}
     .zijfoto.breed img{aspect-ratio:auto}
