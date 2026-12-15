@@ -170,6 +170,10 @@
   .kolom img.qr{width:200px;margin:8px 0 20px;border:1px solid var(--lijn);border-radius:8px}
   .zijfoto{grid-column:2;grid-row:1;align-self:start;position:sticky;top:120px;margin:0}
   .zijfoto img{width:100%;border-radius:14px}
+  /* brede foto boven de tekst, over beide kolommen (Feestdagen: de choepa, Eli 15 dec 2026) */
+  .zijfoto.breed{grid-column:1/-1;position:static;margin:0 0 4px}
+  .zijfoto.breed+.kolom{grid-row:2}
+  .tekst .wrap:has(.breed){row-gap:40px}
   /* twee vaste kolommen, elk met een gelijk aantal feesten; de bovenste kopjes staan op één lijn */
   .overzicht{background:var(--groen-licht);border-radius:14px;padding:26px 30px 16px;margin:8px 0 8px}
   .overzicht>p{font-weight:600;margin:0 0 16px!important}
@@ -194,6 +198,9 @@
     .tekst .wrap,.tekst .wrap.zonder{grid-template-columns:1fr;gap:0;padding-top:32px;padding-bottom:56px}
     .zijfoto{grid-column:1;grid-row:1;position:static;margin:0 0 28px;max-width:360px}
     .zijfoto img{max-height:420px;object-fit:cover;object-position:50% 20%}
+    .zijfoto.breed{max-width:none;margin:0 0 24px}
+    .tekst .wrap:has(.breed){row-gap:0}
+    .zijfoto.breed img{max-height:none}
     .kolom{grid-row:2}
     .kolom p.intro{font-size:19px}
     .kolom h2{font-size:24px;margin-top:40px}
