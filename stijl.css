@@ -271,7 +271,7 @@
   /* Steun */
   .steun{text-align:center;font-size:15.5px;color:var(--grijs);padding:0 0 64px}
   /* Maror-logo wit, zoals op maror.nl, op een olijfbruin dat bij het groen past (proef 15 dec, tint D, daarna lichter gemaakt) */
-  .steun .maror{display:block;width:max-content;margin:16px auto 0;background:#66694b;padding:17px 23px;border-radius:4px}
+  .steun .maror{display:block;width:max-content;margin:16px auto 0;background:#576a4c;padding:17px 23px;border-radius:4px}
   .steun .maror img{height:65px;width:auto;max-width:100%}
 
   /* Voet, zoals bij LJG met kolommen */
