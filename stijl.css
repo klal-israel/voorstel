@@ -158,6 +158,7 @@
   .kolom p.intro{font-size:21px;line-height:1.55;margin-bottom:24px}
   .kolom h2{font:800 28px/1.2 var(--sans);letter-spacing:-.01em;margin:48px 0 14px}
   .kolom h3{font:700 21px/1.3 var(--sans);color:var(--groen);margin:32px 0 8px}
+  .kolom p.datum{font-style:italic;font-size:16px;color:var(--grijs);margin:-4px 0 14px}
   .kolom ul,.kolom ol{margin:0 0 18px;padding-left:24px}
   .kolom li{margin:0 0 6px}
   .kolom li::marker{color:var(--blad-donker)}
@@ -169,10 +170,13 @@
   .kolom img.qr{width:200px;margin:8px 0 20px;border:1px solid var(--lijn);border-radius:8px}
   .zijfoto{grid-column:2;grid-row:1;align-self:start;position:sticky;top:120px;margin:0}
   .zijfoto img{width:100%;border-radius:14px}
-  .overzicht{background:var(--groen-licht);border-radius:14px;padding:26px 30px 14px;margin:8px 0 8px;columns:2;column-gap:40px}
-  .overzicht>p{column-span:all;font-weight:600;margin:0 0 6px!important}
-  .overzicht h3{font:700 13px/1.2 var(--sans)!important;letter-spacing:.12em;text-transform:uppercase;margin:14px 0 6px!important;break-after:avoid}
-  .overzicht ul{list-style:none;padding:0!important;margin:0 0 8px!important;break-inside:avoid}
+  /* twee vaste kolommen, elk met een gelijk aantal feesten; de bovenste kopjes staan op één lijn */
+  .overzicht{background:var(--groen-licht);border-radius:14px;padding:26px 30px 16px;margin:8px 0 8px}
+  .overzicht>p{font-weight:600;margin:0 0 16px!important}
+  .overzicht .kolommen{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+  .overzicht h3{font:700 13px/1.2 var(--sans)!important;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px!important}
+  .overzicht .groep+.groep{margin-top:16px}
+  .overzicht ul{list-style:none;padding:0!important;margin:0 0 8px!important}
   .overzicht li{margin:0 0 3px!important}
   /* formulieren: in het voorstel alleen te zien, niet te versturen */
   .formulier{border:1px solid var(--lijn);border-radius:14px;padding:26px 28px 22px;margin:28px 0 0;max-width:620px}
@@ -196,6 +200,8 @@
     .kolom td{display:block;width:auto!important;padding:4px 0}
     .kolom td:first-child{padding-top:12px;border-top:1px solid var(--lijn)}
     .kolom td+td{border-top:0}
-    .overzicht{columns:1;padding:20px 22px 10px}
+    .overzicht{padding:20px 22px 10px}
+    .overzicht .kolommen{grid-template-columns:1fr}
+    .overzicht .kol+.kol{margin-top:8px} /* plus de 8px onder de lijst: gelijk aan de 16px tussen de groepen */
     .formulier{padding:20px 18px 16px}
   }
