@@ -45,10 +45,11 @@ foreach ($d['paginas'] as $p) {
 
 /* menu's */
 $plekken = [];
+$namen = ['hoofd_nl' => 'Hoofdmenu (Nederlands)', 'hoofd_en' => 'Hoofdmenu (Engels)', 'voet_nl' => 'Voetmenu (Nederlands)', 'voet_en' => 'Voetmenu (Engels)'];
 foreach ($d['menus'] as $plek => $items) {
-    $bestaand = wp_get_nav_menu_object($plek);
+    $bestaand = wp_get_nav_menu_object($namen[$plek]);
     if ($bestaand) wp_delete_nav_menu($bestaand->term_id);
-    $menu = wp_create_nav_menu($plek);
+    $menu = wp_create_nav_menu($namen[$plek]);
     $voeg = function ($item, $ouder) use ($menu, $id, &$voeg) {
         $a = ['menu-item-title' => $item['titel'], 'menu-item-status' => 'publish', 'menu-item-parent-id' => $ouder,
               'menu-item-classes' => $item['klassen'] ?? '', 'menu-item-attr-title' => $item['kort'] ?? ''];
@@ -64,6 +65,7 @@ foreach ($d['menus'] as $plek => $items) {
     $plekken[$plek] = $menu;
 }
 set_theme_mod('nav_menu_locations', $plekken);
+update_user_meta(1, 'nav_menu_recently_edited', $plekken['hoofd_nl']);   // Weergave > Menu's opent met het Nederlandse hoofdmenu
 
 /* instellingen */
 update_option('blogname', 'OJG Klal Yisrael');
