@@ -71,6 +71,5 @@ update_option('blogdescription', '');
 update_option('show_on_front', 'page');
 update_option('page_on_front', $id[$d['voorpagina']]);
 update_option('permalink_structure', '/%postname%/');
-update_option('klal_geen_beheerbalk', 1);
 flush_rewrite_rules();
 echo 'klaar: ' . count($id) . " pagina's, " . count($form) . " formulieren\n";
