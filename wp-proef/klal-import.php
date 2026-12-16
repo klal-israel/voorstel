@@ -7,7 +7,7 @@ kses_remove_filters();
 
 $d = json_decode(file_get_contents('/wordpress/klal-import.json'), true);
 $home = home_url('/');
-$thema = get_template_directory_uri() . '/';
+$thema = home_url('/wp-content/themes/klal-yisrael/');
 
 /* voorbeeldinhoud van WordPress weg */
 foreach (get_posts(['post_type' => ['page', 'post'], 'numberposts' => -1, 'post_status' => 'any']) as $p) wp_delete_post($p->ID, true);
