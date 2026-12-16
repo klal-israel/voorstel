@@ -2,6 +2,8 @@
 /* Proef in WordPress Playground: zet pagina's, formulieren en menu's uit klal-import.json in een lege WordPress.
    Niet bedoeld voor klal-israel.nl zelf (daar bestaan de Nederlandse pagina's al). */
 require_once '/wordpress/wp-load.php';
+/* slot: dit script wist alle pagina's en berichten, en mag dus alleen in een proef-WordPress van Playground draaien */
+if (!preg_match('#^https?://(wpsandbox|playground)\.wordpress\.net/#', home_url('/'))) exit("Gestopt: dit script is alleen voor WordPress Playground.\n");
 wp_set_current_user(1);
 kses_remove_filters();
 
