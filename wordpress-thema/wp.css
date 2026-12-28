@@ -1,0 +1,17 @@
+/* Aanvullingen op stijl.css voor opmaak die WordPress zelf toevoegt. stijl.css is gelijk aan het voorstel. */
+
+/* tabel als blok: WordPress zet er een <figure> omheen */
+.kolom figure.wp-block-table{margin:0}
+
+/* Contact Form 7 in het kader van het voorstel (.formulier) */
+.formulier .wpcf7 form{margin:0}
+.formulier .wpcf7-form-control-wrap{display:block}
+.formulier input.wpcf7-submit{display:inline-block;width:auto;margin:0;font:600 16px/1 var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--groen);color:#fff;cursor:pointer}
+.formulier input.wpcf7-submit:hover{background:#005a3f}
+.formulier .wpcf7-not-valid-tip{font-size:15px;font-weight:400;margin-top:4px}
+.formulier .wpcf7-response-output{margin:18px 0 0!important;border-radius:8px;font-size:16px;font-weight:400}
+
+/* zwarte WordPress-balk voor ingelogde beheerders: de kop van de site schuift eronder in plaats van erachter */
+.admin-bar header{top:32px}
+@media (max-width:782px){.admin-bar header{top:46px}}
+@media (max-width:600px){.admin-bar header{top:0}}
